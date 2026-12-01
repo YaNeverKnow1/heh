@@ -382,4 +382,18 @@ mark {
     margin-top: 40px;
 }
 
+#countdown {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    color: #ff1744;
+    text-align: center;
+
+    text-shadow: 0 0 10px #ff1744;
+    margin-top: 25px;
+}
+
+.classified-file {
+    text-align: center;
+}
 
