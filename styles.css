@@ -77,9 +77,9 @@ mark {
 
 .tab-btn {
     font-family: 'Orbitron', sans-serif;
-    font-size: 15px;
     font-weight: 600;
-    padding: 16px 25px;
+    font-size: 12px;
+    padding: 10px 14px;
     background: #111827;
     color: #00d9ff;
     border: 2px solid #00d9ff;
