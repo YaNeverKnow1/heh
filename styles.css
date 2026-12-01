@@ -462,3 +462,11 @@ mark {
     box-shadow: 0 0 20px #ff1744;
 }
 
+.chess-gallery,
+.ai-meme {
+    color: white;
+}
+
+.ai-meme h2 {
+    color: white;
+}
