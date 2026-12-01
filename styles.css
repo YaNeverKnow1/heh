@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
-/* Website */
+
 body {
     padding: 25px;
     font-family: 'Inter', sans-serif;
@@ -16,7 +16,7 @@ body {
     background-repeat: no-repeat;
 }
 
-/* Title */
+
 .title {
     font-family: 'Orbitron', sans-serif;
     font-size: 42px;
@@ -25,7 +25,7 @@ body {
     letter-spacing: 3px;
 }
 
-/* Header */
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -34,12 +34,12 @@ body {
     gap: 20px;
 }
 
-/* Heading */
+
 h1, h2, h3, h4 {
     color: white;
 }
 
-/* Side by side images */
+
 .image-sections {
     display: flex;
     gap: 30px;
@@ -57,13 +57,13 @@ h1, h2, h3, h4 {
     box-sizing: border-box;
 }
 
-/* Images */
+
 img {
     border: 1px solid #666;
     border-radius: 3px;
 }
 
-/* Highlighted text */
+
 mark {
     background: #333;
     color: white;
@@ -71,7 +71,7 @@ mark {
     border-radius: 4px;
 }
 
-/* Tabs */
+
 .tab-buttons {
     display: flex;
     gap: 12px;
@@ -140,7 +140,7 @@ mark {
 
 
 
-/* Boxes */
+
 .section {
     flex: 1;
     min-width: 250px;
@@ -152,7 +152,7 @@ mark {
     box-sizing: border-box;
 }
 
-/* Future version of people I know styling */
+
 .future-box {
     border: 2px solid #ff1744;
     border-radius: 5px;
@@ -163,10 +163,6 @@ mark {
     box-sizing: border-box;
 }
 
-
-
-
-/* About Page Text */
 .about-page h3 {
     font-family: 'Inter', sans-serif;
     font-size: 17px;
@@ -183,7 +179,7 @@ mark {
     box-shadow: 0 0 15px rgba(0, 217, 255, 0.5);
 }
 
-/* Go Back Link */
+
 .about-page a {
     color: #00d9ff;
     font-family: 'Orbitron', sans-serif;
@@ -351,7 +347,7 @@ mark {
     flex: 1;
 }
 
-/* State secrets */
+
 
 .classified-file {
     background: rgba(0, 0, 0, 0.85);
@@ -401,7 +397,7 @@ mark {
 }
 
 
-/* Chess Meme Gallery */
+
 
 .page-title {
     font-family: 'Orbitron', sans-serif;
@@ -433,7 +429,7 @@ mark {
     box-shadow: 0 0 20px #ff1744;
 }
 
-/* Special AI Meme */
+
 
 .ai-meme {
     text-align: center;
