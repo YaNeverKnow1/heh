@@ -20,20 +20,23 @@
 
 <div class="classified-file">
     <h2>Time Remaining</h2>
-
-    <h1 id="countdown">92 Days</h1>
+    <h1 id="countdown">Loading...</h1>
 </div>
 
 <script>
 
-var end = localStorage.end || (Date.now() + 92 * 86400000);
-localStorage.end = end;
+var end = localStorage.getItem("classifiedEnd");
+
+if (!end) {
+    end = Date.now() + 92 * 86400000;
+    localStorage.setItem("classifiedEnd", end);
+}
 
 var time = end - Date.now();
 
 if (time <= 0) {
     end = Date.now() + 92 * 86400000;
-    localStorage.end = end;
+    localStorage.setItem("classifiedEnd", end);
     time = end - Date.now();
 }
 
