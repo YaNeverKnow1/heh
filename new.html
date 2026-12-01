@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>The Forbidden Files</title>
+    <title>Classified</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -18,3 +18,37 @@
     </div>
 </div>
 
+<div class="classified-file">
+    <h2>Time Remaining</h2>
+
+    <h1 id="countdown">92 Days</h1>
+</div>
+
+<script>
+
+var end = localStorage.end || (Date.now() + 92 * 86400000);
+localStorage.end = end;
+
+var time = end - Date.now();
+
+if (time <= 0) {
+    end = Date.now() + 92 * 86400000;
+    localStorage.end = end;
+    time = end - Date.now();
+}
+
+var days = Math.floor(time / 86400000);
+var hours = Math.floor(time / 3600000) % 24;
+var minutes = Math.floor(time / 60000) % 60;
+var seconds = Math.floor(time / 1000) % 60;
+
+document.getElementById("countdown").innerHTML =
+    days + " Days " +
+    hours + " Hours " +
+    minutes + " Minutes " +
+    seconds + " Seconds";
+
+</script>
+
+</body>
+</html>
