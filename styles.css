@@ -402,10 +402,9 @@ mark {
 
 .page-title {
     font-family: 'Orbitron', sans-serif;
-    color: #ff1744;
+    color: white;
     text-align: center;
     margin: 40px;
-    text-shadow: 0 0 10px #ff1744;
 }
 
 .chess-gallery {
