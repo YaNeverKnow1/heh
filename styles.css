@@ -476,21 +476,12 @@ mark {
 .chess-websites h1 {
     font-family: 'Orbitron', sans-serif;
     color: white;
-
-    text-shadow:
-        0 0 8px white,
-        0 0 18px white;
 }
 
 .chess-websites p {
     font-family: 'Inter', sans-serif;
     color: white;
     font-size: 16px;
-
-    text-shadow:
-        0 0 6px white,
-        0 0 12px white;
-
     margin-bottom: 35px;
 }
 
