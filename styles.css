@@ -421,13 +421,6 @@ mark {
     transition: 0.3s;
 }
 
-.chess-gallery img:hover {
-    transform: scale(1.04);
-    box-shadow: 0 0 20px #ff1744;
-}
-
-
-
 .ai-meme {
     text-align: center;
     margin: 45px 0;
@@ -452,10 +445,6 @@ mark {
     transition: 0.3s;
 }
 
-.ai-meme img:hover {
-    transform: scale(1.03);
-    box-shadow: 0 0 20px #ff1744;
-}
 
 .chess-gallery,
 .ai-meme {
@@ -469,8 +458,4 @@ mark {
 .blue-gallery img {
     border: 2px solid #00d9ff;
     box-shadow: 0 0 10px rgba(0, 217, 255, 0.5);
-}
-
-.blue-gallery img:hover {
-    box-shadow: 0 0 20px #00d9ff;
 }
